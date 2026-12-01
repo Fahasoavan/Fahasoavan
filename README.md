@@ -1,31 +1,29 @@
-# Anjara Fahasoavana
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fahasoavan/Fahasoavan/main/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/Fahasoavan/Fahasoavan/main/banner-light.svg" alt="Anjara Fahasoavana — mobile and full-stack developer" width="100%">
+</picture>
 
-**Mobile & full-stack developer** · Antananarivo, Madagascar  
-Co-founder & CTO at [Antoka](https://antoka.mg)
+I build mobile and full-stack products that keep working when the network doesn't — from the first screen to production. Co-founder & CTO at [Antoka](https://antoka.mg).
 
-I build products that keep working when the network doesn't — from the first screen to production. Most of my work is mobile, offline-first systems and low-connectivity contexts.
-
-Portfolio: **https://anjara-fahasoavana.vercel.app**
-
----
-
-## Selected work
-
-**Antoka** — Trust infrastructure for digital identity in Madagascar.  
-Co-founder & CTO. Public product at [antoka.mg](https://antoka.mg). Internal architecture and client work are confidential.
-
-**Tsara Café** — Specialty-coffee storefront with catalog, cart, simulated checkout, order tracking and a protected admin.  
-[Live](https://tsara-cafe.vercel.app) · [Code](https://github.com/Fahasoavan/tsara-cafe)
-
-**Raphia Mada** — Bilingual B2B catalog and quote-request flow for a hand-woven raphia workshop.  
-[Live](https://raphia-mada.vercel.app) · [Code](https://github.com/Fahasoavan/raphia-mada)
-
-**XAU/USD research system** — Research pipeline with regime-aware XGBoost models and paper trading.  
-Private repository. Research only: no live capital, no performance claims.
+**[Portfolio](https://anjara-fahasoavana.vercel.app)** · [Email](mailto:zoanjarafahasoavana@gmail.com) · Antananarivo, Madagascar (UTC+3)
 
 ---
 
-## Stack
+### Selected work
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **Antoka** | Trust infrastructure for digital identity in Madagascar, built for unreliable connectivity. Co-founder & CTO. | [antoka.mg](https://antoka.mg) |
+| **Tsara Café** | Specialty-coffee storefront: catalog, cart, simulated checkout, order tracking and a protected admin. | [Live](https://tsara-cafe.vercel.app) · [Code](https://github.com/Fahasoavan/tsara-cafe) |
+| **Raphia Mada** | Bilingual B2B catalog and quote-request flow for a hand-woven raphia workshop. | [Live](https://raphia-mada.vercel.app) · [Code](https://github.com/Fahasoavan/raphia-mada) |
+| **XAU/USD research** | Research pipeline with regime-aware XGBoost models and paper trading. Private. Research only — no live capital, no performance claims. | [Case study](https://anjara-fahasoavana.vercel.app/en/projects/xauusd-research) |
+| **AF identity** | Personal visual identity: monogram, palette, typography and usage rules, applied to this portfolio. | [Case study](https://anjara-fahasoavana.vercel.app/en/projects/visual-identity) |
+
+Antoka's internal systems, architecture and client work are confidential. Only public information appears above.
+
+---
+
+### Stack
 
 | | |
 | --- | --- |
@@ -37,7 +35,7 @@ Private repository. Research only: no live capital, no performance claims.
 
 ---
 
-## Currently
+### Currently
 
 - Building Antoka's trust infrastructure as CTO.
 - Open to remote roles and client projects.
@@ -45,10 +43,8 @@ Private repository. Research only: no live capital, no performance claims.
 
 ---
 
-## Contact
+### Contact
 
-- Email: [zoanjarafahasoavana@gmail.com](mailto:zoanjarafahasoavana@gmail.com)
-- Portfolio: **https://anjara-fahasoavana.vercel.app**
-- Location: Antananarivo, Madagascar (UTC+3)
+I answer directly — no forms required.
 
-I answer directly. No forms required.
+[zoanjarafahasoavana@gmail.com](mailto:zoanjarafahasoavana@gmail.com) · [Portfolio](https://anjara-fahasoavana.vercel.app)
